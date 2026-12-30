@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nickname — Portfolio</title>
+<meta name="claude:search" content="A one-page portfolio for yedusis, the lion, with social links, a gallery of character artwork and a video, and a footer. Black and white, minimalist, with a smooth custom cursor.">
+<meta name="description" content="Character art of yedusis, the lion.">
+<meta property="og:title" content="yedusis — Portfolio">
+<meta property="og:description" content="Selected photography, artwork and projects.">
+<meta property="og:type" content="website">
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#000;--paper:#fff;--mist:#f5f5f7;--grey:#86868b;--ease:cubic-bezier(.16,1,.3,1);--pad:clamp(20px,6vw,104px);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--ink);color:var(--paper);font:400 17px/1.47 -apple-system,BlinkMacSystemFont,"SF Pro Text",Inter,Helvetica,Arial,sans-serif;font-optical-sizing:auto;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display",Inter,Helvetica,sans-serif;font-weight:600;letter-spacing:-.045em;line-height:1}
+h2{font-size:clamp(44px,8vw,128px)}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:2px solid #2997ff;outline-offset:4px}
+.hero{height:100svh;min-height:420px;display:grid;place-items:center;overflow:hidden}
+h1{white-space:nowrap;font-size:20vw;letter-spacing:-.065em;padding-right:.065em;will-change:transform,opacity}
+h1 span{display:inline-block;animation:rise 1.4s var(--ease) both}
+.id{display:flex;flex-direction:column;align-items:center;will-change:transform,opacity}
+.tag{margin-top:.6em;font-size:clamp(14px,1.6vw,22px);letter-spacing:.2em;padding-left:.2em;color:var(--grey);animation:rise 1.4s .4s var(--ease) both}
+.tag::before{content:"";display:block;width:clamp(48px,8vw,120px);height:1px;background:currentColor;margin:0 auto 1.2em;translate:-.1em 0}
+@keyframes rise{from{opacity:0;transform:translateY(.25em);filter:blur(14px)}}
+.social{background:var(--paper);color:var(--ink);padding:18vh var(--pad)}
+.social h2{margin-bottom:8vh}
+.row{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:.35em 0;border-bottom:1px solid #d2d2d7;font-size:clamp(30px,5.5vw,84px);font-weight:600;letter-spacing:-.04em;transition:color .4s,padding .6s var(--ease)}
+.row small{font-size:17px;font-weight:400;letter-spacing:0;color:var(--grey);overflow-wrap:anywhere;text-align:right}
+.social:has(.row:hover) .row:not(:hover){color:#c7c7cc}
+.row:hover{padding-left:.25em}
+.label{display:flex;align-items:center;gap:.45em}
+.label svg{width:.75em;height:.62em;flex:none}
+.work{background:var(--paper);color:var(--ink)}
+.work h2{padding:6vh var(--pad) 3vh;text-align:center}
+.lead{padding:0 var(--pad) 8vh;text-align:center;font-size:clamp(19px,2vw,24px);color:var(--grey)}
+#gallery{display:grid;grid-template-columns:1fr 1fr;gap:clamp(48px,8vw,128px) clamp(16px,4vw,64px);align-items:center;max-width:1400px;margin:0 auto;padding:0 var(--pad)}
+figure{min-width:0}
+#gallery figure:first-child{grid-column:1/-1}
+.frame{overflow:hidden;background:var(--mist);clip-path:inset(12% 8%);transition:clip-path 1.3s var(--ease)}
+.in .frame{clip-path:inset(0)}
+.frame img{display:block;width:100%;height:auto;transition:scale 1.2s var(--ease)}
+.frame:hover img{scale:1.02}
+figcaption{padding-top:14px;color:var(--grey)}
+figcaption b{color:var(--ink);font-weight:600;margin-right:8px}
+.film{max-width:1100px;margin:0 auto;padding:14vh var(--pad)}
+.player{position:relative;overflow:hidden;isolation:isolate;border-radius:clamp(20px,3.5vw,44px);box-shadow:0 30px 80px -30px rgba(20,50,20,.55)}
+.film video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#000}
+#play{position:absolute;inset:0;margin:auto;width:clamp(64px,9vw,104px);aspect-ratio:1;border:0;border-radius:50%;background:rgba(255,255,255,.22);-webkit-backdrop-filter:blur(18px) saturate(1.6);backdrop-filter:blur(18px) saturate(1.6);cursor:pointer;transition:scale .5s var(--ease)}
+#play::after{content:"";position:absolute;inset:32% 27% 32% 37%;background:#fff;clip-path:polygon(0 0,100% 50%,0 100%)}
+#play:hover{scale:1.08}
+#play:focus-visible{outline:2px solid #2997ff;outline-offset:4px}
+#play[hidden]{display:none}
+.custom .film video{cursor:auto!important}
+footer{padding:20vh var(--pad) 40px}
+footer h2{text-align:center;margin-bottom:16vh}
+.cols{display:flex;justify-content:center;text-align:center;border-top:1px solid #333;padding-top:40px}
+.cols h3{font-size:14px;color:var(--grey);font-weight:400;margin-bottom:14px}
+.cols a{display:table;margin:0 auto;padding:5px 0;font-size:21px;background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .5s var(--ease)}
+.cols a:hover{background-size:100% 1px}
+.sign{margin-top:12vh;color:var(--grey);font-size:13px;text-align:center}
+.cur{position:fixed;left:0;top:0;border-radius:50%;pointer-events:none;z-index:99;mix-blend-mode:difference;opacity:0;translate:-50% -50%}
+#dot{width:7px;height:7px;background:#fff}
+#ring{width:36px;height:36px;border:1px solid #fff;display:grid;place-items:center;font-size:13px;font-weight:600;color:#000;transition:width .45s var(--ease),height .45s var(--ease),background .3s}
+#ring.link{width:64px;height:64px}
+#ring.image{width:64px;height:64px}
+.cur[hidden]{display:none}
+.custom,.custom *{cursor:none!important}
+.custom .cur{opacity:1}
+@media(max-width:700px){#gallery{grid-template-columns:1fr}.cols{grid-template-columns:1fr}.row{flex-wrap:wrap}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}.frame{clip-path:none}}
+</style>
+</head>
+<body>
+<main>
+  <header class="hero"><div class="id" id="identity"><h1 id="name"><span>yedusis</span></h1><p class="tag">the lion</p></div></header>
+  <section class="social" aria-labelledby="s"><h2 id="s">Find me.</h2><nav id="rows" aria-label="Social media"></nav></section>
+  <section class="work" aria-labelledby="w"><h2 id="w">Art of yedusis.</h2><p class="lead">Drawings of my character, the lion, by different artists.</p><div id="gallery"></div>
+    <figure class="film"><div class="player"><video id="clip" src="video/arcik.mp4" poster="images/poster.webp" controls playsinline preload="none" aria-label="Animation with music"></video><button id="play" type="button" aria-label="Play video" hidden></button></div></figure></section>
+</main>
+<footer>
+  <h2>Say hello.</h2>
+  <div class="cols">
+    <nav aria-label="Social links"><h3>Social</h3><div id="fs"></div></nav>
+  </div>
+  <p class="sign" id="sign"></p>
+</footer>
+<div class="cur" id="ring" aria-hidden="true"></div><div class="cur" id="dot" aria-hidden="true"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/js/brands.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/js/fontawesome.min.js"></script>
+<script>
+/* ========== EDIT YOUR CONTENT HERE ========== */
+const SITE = {
+  nickname: "yedusis",
+  social: [ // [platform, handle, link]
+    ["X", "@yedusis", "https://x.com/yedusis"],
+    ["YT", "@yedusis", "https://youtube.com/@yedusis"],
+    ["Telegram", "@yedusis", "https://t.me/yedusis"],
+    ["Discord", "@yedusis", "https://discord.com/"] // wklej link z zaproszeniem lub do profilu
+  ],
+  // w, h to wymiary pliku w pikselach
+  work: [
+    {src:"images/ref.webp", w:2200, h:1652, title:"Reference sheet", note:"Art by Acidsparkz"},
+    {src:"images/jungle.webp", w:1632, h:2194, title:"Banana grove", note:"Art by JelonMelon, 2026"},
+    {src:"images/blue.webp", w:1517, h:2200, title:"Blue", note:"Art by Artee"},
+    {src:"images/red.webp", w:2200, h:2174, title:"Red", note:"Art by Katori"},
+    {src:"images/sun.webp", w:1280, h:1216, title:"Sunny day", note:"Art by JelonMelon"}
+  ]
+};
+/* ============================================ */
+
+const $ = id => document.getElementById(id);
+const el = (tag, props={}, ...kids) => { const n = Object.assign(document.createElement(tag), props); n.append(...kids); return n; };
+const link = (href, props, ...kids) => el("a", {href, ...(href.startsWith("http") && {target:"_blank", rel:"noopener"}), ...props}, ...kids);
+
+$("name").firstChild.textContent = SITE.nickname;
+// Logotypy z biblioteki Font Awesome
+const ICONS = { X:"x-twitter", YT:"youtube", Telegram:"telegram", Discord:"discord" };
+SITE.social.forEach(([n,h,u]) => {
+  const label = el("span", {className:"label", innerHTML:`<i class="fa-brands fa-${ICONS[n]}" aria-hidden="true"></i>`}, n);
+  $("rows").append(link(u, {className:"row"}, label, el("small", {textContent:h})));
+  $("fs").append(link(u, {textContent:n}));
+});
+$("sign").textContent = `© ${new Date().getFullYear()} ${SITE.nickname}. Made with care.`;
+
+const figs = SITE.work.map(w => el("figure", {},
+  el("div", {className:"frame"}, el("img", {src:w.src, width:w.w, height:w.h, alt:`${w.title}. ${w.note}`, loading:"lazy", decoding:"async"})),
+  el("figcaption", {}, el("b", {textContent:w.title}), w.note)));
+$("gallery").append(...figs);
+
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+}), {threshold:.15});
+figs.forEach(f => io.observe(f));
+
+// Duży przycisk odtwarzania; natywne sterowanie pojawia się po starcie
+const clip = $("clip"), play = $("play");
+clip.controls = false; play.hidden = false;
+play.addEventListener("click", () => clip.play());
+clip.addEventListener("play", () => { play.hidden = true; clip.controls = true; });
+
+const still = matchMedia("(prefers-reduced-motion: reduce)");
+const fine = matchMedia("(hover: hover) and (pointer: fine)");
+const name = $("name"), dot = $("dot"), ring = $("ring");
+
+function fit() { // nickname fills 88% of the screen width
+  name.style.fontSize = "100px";
+  name.style.fontSize = Math.min(100 * innerWidth * .88 / name.offsetWidth, innerHeight * .5) + "px";
+}
+fit(); addEventListener("resize", fit); document.fonts.ready.then(fit);
+
+let mx = 0, my = 0, rx = 0, ry = 0, dx = 0, dy = 0, sy = scrollY, last = performance.now();
+addEventListener("pointermove", e => {
+  if (e.pointerType !== "mouse" || !fine.matches) return;
+  mx = e.clientX; my = e.clientY;
+  if (!document.documentElement.classList.contains("custom")) { rx = dx = mx; ry = dy = my; document.documentElement.classList.add("custom"); }
+});
+addEventListener("pointerover", e => {
+  const image = e.target.closest(".frame");
+  ring.className = "cur" + (image ? " image" : e.target.closest("a,button") ? " link" : "");
+  dot.hidden = ring.hidden = !!e.target.closest("video");
+});
+const off = () => document.documentElement.classList.remove("custom");
+document.documentElement.addEventListener("mouseleave", off);
+addEventListener("keydown", e => e.key === "Tab" && off());
+
+function tick(now) {
+  const dt = Math.min(now - last, 50) / 16.7; last = now;
+  const ease = k => still.matches ? 1 : 1 - Math.pow(1 - k, dt); // same feel at 60 or 120 Hz
+  dx += (mx-dx)*ease(.45); dy += (my-dy)*ease(.45);
+  rx += (mx-rx)*ease(.18); ry += (my-ry)*ease(.18);
+  dot.style.transform = `translate3d(${dx}px,${dy}px,0)`;
+  ring.style.transform = `translate3d(${rx}px,${ry}px,0)`;
+  sy += (scrollY - sy) * ease(.12);
+  if (!still.matches) {
+    const p = Math.min(sy / innerHeight, 1);
+    $("identity").style.transform = `translateY(${p*22}vh) scale(${1 - p*.25})`;
+    $("identity").style.opacity = 1 - p;
+  }
+  requestAnimationFrame(tick);
+}
+requestAnimationFrame(tick);
+</script>
+</body>
+</html>
